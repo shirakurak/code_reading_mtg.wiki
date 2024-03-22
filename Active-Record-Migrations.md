@@ -1,3 +1,7 @@
+以下、コードを読む会でのメモたち
+
+---
+
 db:migrateの実行の流れをまとめる！
 
 https://github.dev/rails/rails/blob/9e01d93547e2082e2e88472748baa0f9ea63c181/activerecord/lib/active_record/migration.rb
